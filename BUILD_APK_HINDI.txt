@@ -1,0 +1,15 @@
+ANANT PROMOTIONS APK BANANE KA TARIKA (PHONE SE)
+
+1. Is ZIP ko extract karein.
+2. github.com par sign in karke New repository banayein. Naam: AnantPromotionsAndroid
+3. Extract kiye hue AnantPromotions folder ke ANDAR ki sabhi files/folders repository ke main (root) mein upload karein. .github folder bhi upload hona chahiye.
+4. GitHub repository mein Actions tab kholein.
+5. 'Build Anant Promotions APK' workflow select karein.
+6. 'Run workflow' dabayein. Build complete hone tak wait karein.
+7. Successful run kholkar neeche Artifacts mein 'Anant-Promotions-debug-APK' download karein.
+8. ZIP artifact extract karke app-debug.apk par tap karke install karein. Android agar permission maange to isi installation ke liye allow karein.
+
+NOTE:
+- Ye debug APK testing ke liye hai, Play Store release ke liye signed release build alag se banana hoga.
+- Build tabhi chalega jab repository mein app/, build.gradle, settings.gradle, gradle.properties aur .github/workflows/build-apk.yml root par hon.
+- Website ka content internet se load hota hai: https://anant-promotions-2026.pages.dev/
